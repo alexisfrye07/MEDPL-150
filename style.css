@@ -1,0 +1,380 @@
+
+/* GENERAL WEBSITE STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #F8F5F0;
+    --blush: #EADBD7;
+    --rose: #B7837C;
+    --dark-rose: #946963;
+    --brown: #493D39;
+    --muted: #82746F;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: var(--cream);
+    border-bottom: 1px solid var(--blush);
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 22px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--brown);
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--rose);
+}
+
+/* HOME PAGE */
+
+.hero {
+    text-align: center;
+    padding: 120px 25px 130px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--dark-rose);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1,
+.page-heading h1,
+.statement-page h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--rose);
+    display: block;
+}
+
+.hero-line {
+    width: 65px;
+    height: 2px;
+    background-color: var(--rose);
+    margin: 30px auto;
+}
+
+.introduction {
+    max-width: 680px;
+    margin: 0 auto 35px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background-color: var(--rose);
+    color: var(--white);
+    padding: 14px 30px;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: var(--dark-rose);
+    transform: translateY(-2px);
+}
+
+/* VISUAL DESIGNS PREVIEW */
+
+.home-preview {
+    background-color: var(--blush);
+    text-align: center;
+    padding: 85px 25px;
+}
+
+.home-preview h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.home-preview p {
+    color: var(--muted);
+    max-width: 550px;
+    margin: 0 auto 20px;
+}
+
+.text-link {
+    color: var(--dark-rose);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PROJECTS PAGE */
+
+.projects-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 35px;
+}
+
+.page-heading {
+    text-align: center;
+    padding: 45px 0 70px;
+}
+
+.page-heading p:last-child {
+    color: var(--muted);
+    max-width: 600px;
+    margin: auto;
+}
+
+/* INDIVIDUAL PROJECTS */
+
+.project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 45px 0;
+    border-bottom: 1px solid var(--blush);
+}
+
+.project:nth-of-type(even) .project-image {
+    order: 2;
+}
+
+.project-image {
+    background-color: var(--blush);
+    min-height: 280px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: contain;
+    display: block;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-number {
+    color: var(--dark-rose);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.project-info h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.project-info p:last-child {
+    color: var(--muted);
+}
+
+/* CREATIVE STATEMENT PAGE */
+
+.statement-page {
+    max-width: 850px;
+    margin: auto;
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.statement-content {
+    text-align: left;
+    background-color: var(--white);
+    padding: 40px;
+    margin: 40px 0;
+    border-left: 3px solid var(--rose);
+    border-radius: 4px;
+}
+
+.statement-content p {
+    margin-bottom: 20px;
+    color: var(--muted);
+}
+
+/* BACK TO HOME */
+
+.back-home {
+    text-align: center;
+    padding: 65px 0 30px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--blush);
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 85px 20px;
+    }
+
+    .project {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project:nth-of-type(even) .project-image {
+        order: 0;
+    }
+
+    .project-info {
+        padding: 10px 0;
+    }
+
+    .statement-content {
+        padding: 25px;
+    }
+}
+
+/* WRITTEN REFLECTIONS PAGE */
+
+.reflections-page {
+    max-width: 950px;
+    margin: auto;
+    padding: 60px 35px;
+}
+
+.reflections-page .page-heading {
+    text-align: center;
+    padding: 45px 0 65px;
+}
+
+.reflections-page .page-heading p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: var(--muted);
+}
+
+/* INDIVIDUAL REFLECTION SECTIONS */
+
+.reflection {
+    background-color: var(--white);
+    padding: 40px;
+    margin-bottom: 35px;
+    border-radius: 5px;
+    border-left: 3px solid var(--rose);
+    box-shadow: 0 5px 20px rgba(73, 61, 57, 0.04);
+}
+
+.reflection-number {
+    color: var(--dark-rose);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.reflection h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.reflection-date {
+    color: var(--rose);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.reflection-content p {
+    color: var(--muted);
+    margin-bottom: 18px;
+    line-height: 1.9;
+}
+
+/* MOBILE REFLECTIONS */
+
+@media (max-width: 700px) {
+
+    .reflections-page {
+        padding: 40px 20px;
+    }
+
+    .reflection {
+        padding: 25px;
+    }
+
+    .reflection h2 {
+        font-size: 25px;
+    }
+
+}
